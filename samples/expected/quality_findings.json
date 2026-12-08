@@ -1,0 +1,63 @@
+{
+  "agent": "code_quality",
+  "status": "completed",
+  "findings": [
+    {
+      "id": "QUA-001",
+      "category": "quality",
+      "severity": "medium",
+      "line": 12,
+      "message": "Use of eval [W0123]",
+      "suggestion": "Avoid eval(); use ast.literal_eval or a safe parser.",
+      "source": "pylint",
+      "rule": "eval-used"
+    },
+    {
+      "id": "QUA-002",
+      "category": "quality",
+      "severity": "low",
+      "line": 1,
+      "message": "Missing module docstring [C0114]",
+      "suggestion": "Add a short docstring at the top describing the file.",
+      "source": "pylint",
+      "rule": "missing-module-docstring"
+    },
+    {
+      "id": "QUA-003",
+      "category": "quality",
+      "severity": "low",
+      "line": 1,
+      "message": "Missing function or method docstring [C0116]",
+      "suggestion": "Add a docstring explaining what the function does, its parameters and return value.",
+      "source": "pylint",
+      "rule": "missing-function-docstring"
+    },
+    {
+      "id": "QUA-004",
+      "category": "quality",
+      "severity": "low",
+      "line": 8,
+      "message": "Missing function or method docstring [C0116]",
+      "suggestion": "Add a docstring explaining what the function does, its parameters and return value.",
+      "source": "pylint",
+      "rule": "missing-function-docstring"
+    },
+    {
+      "id": "QUA-005",
+      "category": "quality",
+      "severity": "low",
+      "line": 11,
+      "message": "Missing function or method docstring [C0116]",
+      "suggestion": "Add a docstring explaining what the function does, its parameters and return value.",
+      "source": "pylint",
+      "rule": "missing-function-docstring"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "tools_used": [
+      "pylint"
+    ],
+    "warnings": []
+  }
+}

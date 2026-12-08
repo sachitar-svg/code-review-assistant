@@ -1,0 +1,47 @@
+# Secrets - never commit these
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Testing and tool caches
+.pytest_cache/
+.coverage
+htmlcov/
+.pylint.d/
+.mypy_cache/
+.ruff_cache/
+
+# Database (generated at runtime)
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated reports and uploads
+reports/output/
+*.pdf
+uploads/
+
+# Streamlit local secrets
+.streamlit/secrets.toml
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Zips
+*.zip
