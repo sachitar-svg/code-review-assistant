@@ -1,0 +1,23 @@
+{
+  "agent": "security_analysis",
+  "status": "completed",
+  "findings": [
+    {
+      "id": "SEC-001",
+      "category": "security",
+      "severity": "medium",
+      "line": 12,
+      "message": "Use of possibly insecure function - consider using safer ast.literal_eval. [B307, confidence: High]",
+      "suggestion": "Never eval() user input. Use ast.literal_eval for literals or a safe expression parser.",
+      "source": "bandit",
+      "rule": "B307"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "tools_used": [
+      "bandit"
+    ],
+    "warnings": []
+  }
+}
