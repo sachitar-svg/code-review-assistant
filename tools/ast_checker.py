@@ -3,6 +3,7 @@
 No API key or external package needed.
 """
 import ast
+import warnings
 
 from tools.finding_utils import make_finding
 
@@ -10,7 +11,9 @@ from tools.finding_utils import make_finding
 def check_syntax(code):
     """Return a list of syntax findings (empty list means the code parses)."""
     try:
-        compile(code, "<submitted>", "exec")
+        with warnings.catch_warnings():
+            warnings.simplefilter("ignore")  # e.g. SyntaxWarning for `x is 5`
+            compile(code, "<submitted>", "exec")
         return []
     except SyntaxError as exc:
         text = (exc.text or "").rstrip()
